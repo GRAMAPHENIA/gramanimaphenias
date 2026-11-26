@@ -5,6 +5,14 @@ El proyecto usa versionado por hitos (`0.x`) mientras el kit se estabiliza.
 
 ## [Sin publicar]
 
+### Cierre del experimento 002
+
+- El autor aprobó el render con cámara D y sonido v4 de campanas y oleaje.
+- Se guardó el orden final del grafo en `002.blend` con las dimensiones medidas
+  en el editor de Blender. Al reabrirlo se verificaron la cámara, los enlaces
+  y las transformaciones de las 1216 instancias en seis fotogramas respecto de
+  la versión anterior.
+
 ### Corregido
 - `LICENSE` con texto MIT estándar para que GitHub lo reconozca.
 

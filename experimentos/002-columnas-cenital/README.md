@@ -5,10 +5,10 @@ Cada columna **se enciende al llegar al punto más alto y se apaga mientras cae*
 **desprende una esfera** que sube frenando, se va achicando y se oscurece hasta desaparecer.
 Bucle perfecto de 100 fotogramas (4,17 s a 24 fps), vertical 1080x1920, EEVEE.
 
-> Paleta (azul acero y ámbar), cámara y ritmo **provisionales**: son una propuesta técnica, no una
-> identidad visual. El autor decide la estética definitiva.
+> Experimento cerrado y aprobado por el autor con la paleta y el ritmo del render final,
+> cámara D y sonido v4 de campanas y oleaje.
 
-Preview de la versión actual (cámara D, esferas campana, sonido v4), con el bucle repetido 3 veces (12,5 s):
+Render final aprobado (cámara D, esferas campana, sonido v4), con el bucle repetido 3 veces (12,5 s):
 [`media/002-columnas-camara-d.mp4`](../../media/002-columnas-camara-d.mp4).
 Se conservan los anteriores: `media/002-columnas-esferas.mp4` (cámara diagonal anterior, sin campanas, sonido v2b) y
 `media/002-columnas-cenital.mp4` (cámara cenital, sin esferas).
