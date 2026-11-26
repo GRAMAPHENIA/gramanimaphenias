@@ -56,9 +56,7 @@ tres vueltas del bucle. El archivo fuente guarda el orden final del grafo.
 
 ### Próximo paso
 
-Revisar con el autor la escena de estudio que ya existe en
-`experimentos/002-columnas-cenital/003.blend` (archivo local en Boris) y definir
-qué se quiere trabajar en el 003.
+Definir con el autor la idea del próximo experimento audiovisual (003).
 
 La investigación de Grease Pencil, Cycles y compositor sigue abierta como trabajo
 del laboratorio. Las mediciones de render y temperatura quedan en
